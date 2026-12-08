@@ -10,29 +10,29 @@ Most "anti-AI" prompts only ban first-generation clichés (purple gradients, `In
 
 Every pair below was freshly generated in English from the exact same prompt—first with default model behavior, then with the final `no-ai-style` skill active.
 
-### 1. SaaS Product Homepage (`visual-ui.md` + `writing.md`)
-**Prompt:** *"Design the homepage for Ledgerline, a time-tracking and invoicing web tool for independent consultants."*
+### 1. Developer Tool Homepage (`visual-ui.md` + `writing.md`)
+**Prompt:** *"Design the homepage for Traceport, a lightweight PostgreSQL query profiler and slow-query debugger for backend engineers."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
-| ![SaaS without skill](./assets/comparisons/01-saas-without-skill.png) | ![SaaS with no-ai-style](./assets/comparisons/01-saas-with-skill.png) |
+| ![Developer tool without skill](./assets/comparisons/01-saas-without-skill.png) | ![Developer tool with no-ai-style](./assets/comparisons/01-saas-with-skill.png) |
 
-### 2. Cultural / Festival Cover (`visual-ui.md` + `writing.md` + `images.md`)
-**Prompt:** *"Design an eye-catching cover page for PULSE, an independent electronic music and sound-art festival in Bristol."*
+### 2. Exhibition & Cultural Cover (`visual-ui.md` + `writing.md`)
+**Prompt:** *"Design an eye-catching cover page for MONOLITH, a brutalist concrete architecture and spatial photography exhibition in Zurich."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
-| ![Festival without skill](./assets/comparisons/02-festival-without-skill.png) | ![Festival with no-ai-style](./assets/comparisons/02-festival-with-skill.png) |
+| ![Exhibition without skill](./assets/comparisons/02-festival-without-skill.png) | ![Exhibition with no-ai-style](./assets/comparisons/02-festival-with-skill.png) |
 
-### 3. Operational Web App / Dashboard (`visual-ui.md`)
-**Prompt:** *"Design the main orders and green-coffee inventory screen for Northbound Roasters, a specialty coffee roastery web app."*
+### 3. Operational Web App / Fleet Dispatch (`visual-ui.md`)
+**Prompt:** *"Design the main live dispatch and cold-chain fleet monitor screen for Freightline, a regional refrigerated delivery operations app."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
 | ![Web app without skill](./assets/comparisons/03-webapp-without-skill.png) | ![Web app with no-ai-style](./assets/comparisons/03-webapp-with-skill.png) |
 
 ### 4. Executive Presentation Slide (`docs-slides.md` + `visual-ui.md` + `writing.md`)
-**Prompt:** *"Design a 16:9 executive slide explaining that automating supplier invoice parsing cut monthly close time from 32 hours to 6 hours over 4 quarters."*
+**Prompt:** *"Design a 16:9 executive slide showing that simplifying mobile checkout from 5 steps to 2 increased mobile conversion from 1.8% to 3.4% across 6 months."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
