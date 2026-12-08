@@ -15,35 +15,35 @@ Every pair below was freshly generated in English from the exact same prompt—f
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
-| ![Developer tool without skill](./assets/comparisons/01-saas-without-skill.png) | ![Developer tool with no-ai-style](./assets/comparisons/01-saas-with-skill.png) |
+| ![Developer tool without skill](./assets/comparisons/01-traceport-without.png) | ![Developer tool with no-ai-style](./assets/comparisons/01-traceport-with.png) |
 
 ### 2. Exhibition & Cultural Cover (`visual-ui.md` + `writing.md`)
 **Prompt:** *"Design an eye-catching cover page for MONOLITH, a brutalist concrete architecture and spatial photography exhibition in Zurich."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
-| ![Exhibition without skill](./assets/comparisons/02-festival-without-skill.png) | ![Exhibition with no-ai-style](./assets/comparisons/02-festival-with-skill.png) |
+| ![Exhibition without skill](./assets/comparisons/02-monolith-without.png) | ![Exhibition with no-ai-style](./assets/comparisons/02-monolith-with.png) |
 
 ### 3. Operational Web App / Fleet Dispatch (`visual-ui.md`)
 **Prompt:** *"Design the main live dispatch and cold-chain fleet monitor screen for Freightline, a regional refrigerated delivery operations app."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
-| ![Web app without skill](./assets/comparisons/03-webapp-without-skill.png) | ![Web app with no-ai-style](./assets/comparisons/03-webapp-with-skill.png) |
+| ![Web app without skill](./assets/comparisons/03-freightline-without.png) | ![Web app with no-ai-style](./assets/comparisons/03-freightline-with.png) |
 
 ### 4. Executive Presentation Slide (`docs-slides.md` + `visual-ui.md` + `writing.md`)
 **Prompt:** *"Design a 16:9 executive slide showing that simplifying mobile checkout from 5 steps to 2 increased mobile conversion from 1.8% to 3.4% across 6 months."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
-| ![Slide without skill](./assets/comparisons/04-slide-without-skill.png) | ![Slide with no-ai-style](./assets/comparisons/04-slide-with-skill.png) |
+| ![Slide without skill](./assets/comparisons/04-checkout-without.png) | ![Slide with no-ai-style](./assets/comparisons/04-checkout-with.png) |
 
 ### 5. Documentary Photography Prompt (`images.md`)
 **Prompt:** *"A photograph of a ceramicist working at their pottery wheel in a small studio in the morning."*
 
 | Without skill | With `no-ai-style` |
 | :---: | :---: |
-| ![Photo without skill](./assets/comparisons/05-photo-without-skill.jpg) | ![Photo with no-ai-style](./assets/comparisons/05-photo-with-skill.jpg) |
+| ![Photo without skill](./assets/comparisons/05-ceramicist-without.jpg) | ![Photo with no-ai-style](./assets/comparisons/05-ceramicist-with.jpg) |
 
 ---
 
